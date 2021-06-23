@@ -2,8 +2,8 @@
 
 2. Your proxy list.  It **must be private proxies** and be in this **format**;
 
-IPADRESS:PORT:USERNAME:PASSWORD
-IPADRESS:PORT:USERNAME:PASSWORD
+IPADRESS:PORT:USERNAME:PASSWORD<br/>
+IPADRESS:PORT:USERNAME:PASSWORD<br/>
 ....
 
 3. Stream URL.
