@@ -15,4 +15,4 @@
 
 4. Stream URL.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt.png)
+![Configuration](https://mytwitchbot.com/images/ConfigureIt1_2.png)
