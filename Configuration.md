@@ -3,7 +3,9 @@
 
 2. Refresh interval of Chrome browsers. Re-establishes connection, you better set.
 
-3. Your proxy list. You have to buy **private proxies**. You can buy it from [Buy private proxies](https://www.webshare.io/?referral_code=ceuygyx4sir2).
+3. Preferred stream quality.
+
+4. Your proxy list. You have to buy **private proxies**. You can buy it from [Buy private proxies](https://www.webshare.io/?referral_code=ceuygyx4sir2).
    Create a .txt file in this **format**;
 
    IPADRESS:PORT:USERNAME:PASSWORD<br/>
@@ -13,6 +15,6 @@
 
    Don't forget, these **must be private proxies**.
 
-4. Stream URL.
+5. Stream URL.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt1_2.png)
+![Configuration](https://mytwitchbot.com/images/ConfigureIt1_3.png)
