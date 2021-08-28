@@ -19,9 +19,9 @@
 
 5. Login credentials. Type it in this format;
 
-   Username Password
-   Username2 Password2
-   Username3 Password3
+   Username Password<br/>
+   Username2 Password2<br/>
+   Username3 Password3<br/>
    .......
 
 ![Configuration](https://mytwitchbot.com/images/ConfigureIt1_4.png)
