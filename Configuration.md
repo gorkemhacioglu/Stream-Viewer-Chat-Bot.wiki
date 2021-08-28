@@ -11,10 +11,17 @@
    IPADRESS:PORT:USERNAME:PASSWORD<br/>
    IPADRESS:PORT:USERNAME:PASSWORD<br/>
    IPADRESS:PORT:USERNAME:PASSWORD<br/>
-   ....
+   ......
 
    Don't forget, these **must be private proxies**.
 
 5. Stream URL.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt1_3.png)
+5. Login credentials. Type it in this format;
+
+   Username Password
+   Username2 Password2
+   Username3 Password3
+   .......
+
+![Configuration](https://mytwitchbot.com/images/ConfigureIt1_4.png)
