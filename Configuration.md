@@ -15,13 +15,17 @@
 
    Don't forget, these **must be private proxies**.
 
-5. Stream URL.
+5. Open in headless(invisible) browser.
 
-5. Login credentials. Type it in this format;
+6. Stream URL.
+
+7. Login credentials. Type it in this format;
 
    Username Password<br/>
    Username2 Password2<br/>
    Username3 Password3<br/>
    .......
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt1_4.png)
+8. Bot & Live viewers count.
+
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_0.png)
