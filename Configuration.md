@@ -28,4 +28,4 @@
 
 8. Bot & Live viewers count.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_1.png)
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_2.png)
