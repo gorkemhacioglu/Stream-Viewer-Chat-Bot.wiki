@@ -28,4 +28,6 @@
 
 8. Bot & Live viewers count.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_2.png)
+9. Use low CPU&RAM.
+
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_4.png)
