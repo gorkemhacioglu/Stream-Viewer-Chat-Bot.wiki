@@ -30,4 +30,4 @@
 
 9. Use low CPU&RAM.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_5.png)
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_5_2.png)
