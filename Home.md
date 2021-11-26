@@ -11,4 +11,4 @@
 
 5. Start the bot.
 
-![](https://mytwitchbot.com/images/ui1_3.png)
+![](https://mytwitchbot.com/images/ui2_5_2.png)
