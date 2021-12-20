@@ -30,4 +30,6 @@
 
 9. Use low CPU&RAM.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_5_2.png)
+10. Stream service.
+
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_6.png)
