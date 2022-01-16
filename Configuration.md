@@ -32,4 +32,4 @@
 
 10. Stream service.
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_6.png)
+![Configuration](https://mytwitchbot.com/images/ConfigureIt2_7.png)
