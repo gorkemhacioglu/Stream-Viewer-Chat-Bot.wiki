@@ -5,7 +5,7 @@
 
 2. Extract files from Zip.
 
-3. Run _TwitchBotUI.exe_
+3. Run _StreamViewerBot.exe_
 
 4. Configure app as you desired. [https://github.com/gorkemhacioglu/Stream-Viewer-Bot/wiki/Configuration](Configuration)
 
