@@ -32,4 +32,9 @@
 
 10. Chat messages for logged in viewers. (Optional)
 
-![Configuration](https://mytwitchbot.com/images/ConfigureIt2_8.png)
+11. User-Agent list. (Optional)
+
+12. Start button.
+
+
+![Configuration](https://streamviewerbot.com/images/ConfigureIt3_0.png)
