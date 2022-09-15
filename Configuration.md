@@ -17,7 +17,7 @@
 
 5. Stream URL. (Required)
 
-6. Login credentials. (Optional) Type it in this format;
+6. Login credentials. (Optional/ for Facebook a must) Type it in this format;
 
    Username Password<br/>
    Username2 Password2<br/>
