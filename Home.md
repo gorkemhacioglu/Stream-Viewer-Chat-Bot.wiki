@@ -1,7 +1,7 @@
 # Welcome to the Stream Viewer Bot wiki!
 
 ## * How to run?
-1. Please download the latest version from [Stream Viewer Bot](https://mytwitchbot.com/) or [GitHub Releases](https://github.com/gorkemhacioglu/Stream-Viewer-Bot/releases)
+1. Please download the latest version from [Stream Viewer Bot](https://streamviewerbot.com/) or [GitHub Releases](https://github.com/gorkemhacioglu/Stream-Viewer-Bot/releases)
 
 2. Extract files from Zip.
 
